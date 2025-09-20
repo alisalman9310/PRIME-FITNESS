@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="trainer.css">
+    <title>Prime Fitness</title>
+</head>
+<body>
+    
+  <!-- header section code-->
+   
+    <header>
+
+        <a href="#home" class="logo">Prime <span>Fitness</span></a>
+
+        <div class="bx bx-menu" id="menu-icon"></div>
+
+
+        <ul class="navbar">
+            <li><a href="prime.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="price.html">Pricing</a></li>
+            <li><a href="#trainer">Trainers</a></li>
+            <li><a href="review.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            
+        </ul>
+
+        <div class="top-btn">
+          <a href="#" class="nav-btn">Join Us</a>
+        </div>
+
+    </header>
+
+    <!--trainer section code-->
+
+    
+<section class="trainers" id="trainers">
+  <h2 class="section__title">Meet Our <span>Trainers</span></h2>
+  <p class="section__subtitle">Our certified trainers are here to guide and motivate you every step of the way.</p>
+
+  <div class="trainers__grid">
+
+
+    <!-- Trainer 1 -->
+
+    <div class="trainer-card" data-aos="zoom-in">
+      <img src="photos portion/image1010.jpg" alt="Trainer 1">
+      <h3>DAVID WILLIAMS</h3>
+      <p>Body Builder Coach</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- Trainer 2 -->
+
+    <div class="trainer-card" data-aos="zoom-in">
+      <img src="photos portion/image.lalala.jpg" alt="Trainer 2">
+      <h3>SOPHIE LEE</h3>
+      <p>Yoga & Wellness Expert</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- Trainer 3 -->
+
+    <div class="trainer-card" data-aos="zoom-in">
+      <img src="photos portion/image.buider.jpg" alt="Trainer 3">
+      <h3>MICHEAL SMITH</h3>
+      <p>Personal Trainer</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- Trainer 4 -->
+
+    <div class="trainer-card" data-aos="zoom-in">
+      <img src="photos portion/image.personal.jpg" alt="Trainer 4">
+      <h3>EMILY JOhNSON</h3>
+      <p>Nutrition Coach</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!--trainer 5 -->
+
+    <div class="trainer-card" data-aos="zoom-in">
+      <img src="photos portion/image.yoga.jpg" alt="Trainer 4">
+      <h3>ROSY RIVERA</h3>
+      <p>Cardio Coach</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- bmi section code-->
+
+<section class="bmi" id="bmi">
+  <div class="left">
+    <h2 class="heading" data-aos="zoom-in-down">Body <span>Mass</span><span> Index</span></h2>
+    <h1 class="header" data-aos="zoom-in-down">What Is BMI?</h1>
+    <p data-aos="zoom-in-down">
+      Body Mass Index (BMI) is a simple calculation using height and weight. 
+      It helps determine if your weight is healthy for your height.
+    </p>
+  </div>
+
+  <div class="right" data-aos="zoom-in-down">
+    <h1>Calculate Your BMI</h1>
+    <form id="bmi-form" data-aos="zoom-in-down">
+      <input type="number" id="weight" placeholder="Weight (KG)" required />
+      <input type="number" id="height" placeholder="Height (CM)" required />
+      <input type="number" id="age" placeholder="Age" required />
+
+      <select id="gender" required>
+        <option value="">Select Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+
+      <input type="submit" value="Calculate" />
+    </form>
+
+    <div id="bmi-result"></div>
+  </div>
+</section>
+
+
+<!-- Footer Section Code -->
+<footer class="footer">
+  <div class="social">
+    <a href="#"><i class='bx bxl-facebook'></i></a>
+    <a href="#"><i class='bx bxl-instagram'></i></a>
+    <a href="#"><i class='bx bxl-linkedin'></i></a>
+  </div>
+
+  <p class="copyright">
+    &copy; Prime Fitness 2025 - All Rights Reserved
+  </p>
+</footer>
+
+<script src="trainer.js"></script>
+
+</body>
+</html>

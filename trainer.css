@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: -apple-system, sans-serif;
+}
+
+:root {
+    --bg-color: #000;
+    --snd-bg-color: #111;
+    --text-color: #fff;
+    --main-color: #45ffca;
+}
+
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body{
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+section{
+    min-height: 100vh;
+    padding: 10rem 8% 2rem;
+}
+
+/* Header Section Code */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 9%;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter:blur(10px);
+  transition: all 0.5s ease;
+}
+
+.logo {
+  font-size: 3rem;
+  color: var(--text-color);
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+span {
+  color: var(--main-color);
+}
+
+/* navbar section code*/
+
+.navbar{
+    display: flex;
+}
+
+.navbar a{
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: var(--text-color);
+    margin-left: 3rem;
+    transition: all 0.5s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.navbar a:hover,
+.navbar a.active{
+    color: var(--main-color);
+    border-bottom: 3px solid var(--main-color);
+}
+
+.nav-btn{
+    display: inline-block;
+    padding: 1.8rem 2.8rem;
+    background: transparent;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    border-radius: 1rem;
+    font-size: 1.4rem;
+    font-weight: 500;
+    transition: all 0.5s ease;
+}
+
+.nav-btn:hover{
+    background: var(--main-color);
+    color: var(--text-color);
+    box-shadow: 0 0 18px var(--main-color);
+}
+
+#menu-icon{
+    font-size: 3.6rem;
+    color: var(--main-color);
+    cursor: pointer;
+    display: none;
+}
+
+/* trainer section code */
+
+.trainers {
+  padding: 70px 10%;
+  background: var(--snd-bg-color);
+  text-align: center;
+}
+
+.trainers .section__title {
+  font-size: 4rem;
+  margin-bottom: 10px;
+  color: var(--text-color);
+  padding: 70px;
+}
+
+.trainers .section__subtitle {
+  font-size: 2rem;
+  color: var(--text-color);
+  margin-bottom: 50px;
+}
+
+.trainers__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.trainer-card {
+  background: #f9f9f9;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trainer-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.trainer-card h3 {
+  font-size: 1.6rem;
+  margin: 10px 0 5px;
+  color: #222;
+}
+
+.trainer-card p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.trainer-card .socials a {
+  font-size: 1.2rem;
+  margin: 0 8px;
+  color: #e63946;
+  transition: color 0.3s;
+}
+
+.trainer-card .socials a:hover {
+  color: #222;
+}
+
+.trainer-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* bmi section code*/
+
+.bmi {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 30px 20px;
+  max-width: 800px;
+  margin: auto;
+  padding-bottom: 10px;
+}
+
+.bmi .left, 
+.bmi .right {
+  flex: 1 1 50%;
+}
+
+.bmi h1, .bmi h2 {
+  margin-bottom: 15px;
+}
+
+.bmi h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.bmi h2 {
+    font-size: 5rem;
+    font-weight: 800;
+    text-align: center;
+}
+
+.bmi p {
+  font-size: 2rem;
+  font-weight: 400;
+  text-align: center;
+}
+.bmi form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-bottom: 20px;
+}
+
+.bmi input, .bmi select {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--main-color);
+  text-align: center;
+}
+
+.bmi input[type="submit"] {
+  background: var(--main-color);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bmi input[type="submit"]:hover {
+  background: var(--main-color);
+}
+
+#bmi-result {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/*footer section code*/
+
+.footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  padding: 40px 0;
+  background: var(--snd-bg-color);
+}
+
+.footer .social {
+  text-align: center;
+  padding-bottom: 20px;
+  color: var(--main-color);
+}
+
+.footer .social a {
+  font-size: 25px;
+  color: var(--main-color);
+  border: 2px solid var(--main-color);
+  width: 42px;
+  height: 42px;
+  line-height: 42px;
+  display: inline-block;
+  text-align: center;
+  border-radius: 50%;
+  margin: 0 10px;
+  transition: 0.3s ease-in-out;
+}
+
+.footer .social a:hover {
+  transform: scale(1.2) translateY(-10px);
+  background: var(--main-color);
+  color: #131313;
+  box-shadow: 0 0 25px var(--main-color);
+}
+
+.footer .copyright{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: var(--text-color);
+}
+
+/* responsive section code */
+
+@media (max-width: 991px) {
+  header { padding: 2rem 5%; }
+  .navbar a { margin-left: 2rem; font-size: 1.3rem; }
+}
+
+@media (max-width: 768px) {
+  #menu-icon { display: block; }
+  .navbar {
+    position: absolute;
+    top: 100%; right: -100%;
+    background: var(--snd-bg-color);
+    flex-direction: column;
+    width: 200px;
+    padding: 2rem;
+    transition: 0.3s;
+  }
+  .navbar.active { right: 0; }
+  .navbar a { margin: 1.5rem 0; }
+  .bmi { flex-direction: column; }
+  .bmi .left, .bmi .right { flex: 1 1 100%; }
+}
+
+@media (max-width: 480px) {
+  html { font-size: 55%; }
+  .logo { font-size: 2.2rem; }
+  .section__title { font-size: 3rem; }
+  .section__subtitle { font-size: 1.6rem; }
+  .bmi h2 { font-size: 3.5rem; }
+  .bmi h1 { font-size: 2.2rem; }
+  .bmi p { font-size: 1.6rem; }
+}
